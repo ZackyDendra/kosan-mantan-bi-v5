@@ -10,7 +10,7 @@ const jakarta = Plus_Jakarta_Sans({
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
   variable: "--font-cormorant",
-  weight: ["500", "600", "700"],
+  weight: "600",
   style: ["normal", "italic"],
 });
 
